@@ -1,0 +1,3 @@
+Python is easy to learn, and Python is fun to use.
+A dictionary stores a word and its count, and a loop reads every word.
+Learn a little every day, and the code will start to make sense!
